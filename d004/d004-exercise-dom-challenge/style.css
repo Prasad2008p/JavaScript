@@ -1,0 +1,25 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+}
+
+#container {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+#box {
+  align-content: center;
+  background: red;
+  color: white;
+  display: grid;
+  height: 200px;
+  justify-content: center;
+  transition: opacity 0.5s ease;
+  width: 200px;
+}
+
+#box.is-blue {
+  background: blue;
+}

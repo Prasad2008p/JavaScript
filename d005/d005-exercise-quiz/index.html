@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Application</title>
+  </head>
+  <body>
+    <main>
+      <h1>One-question quiz</h1>
+     <fieldset>
+  <legend>Which planet is the largest?</legend>
+  <label><input type="radio" name="answer" value="A" /> Earth</label>
+  <label><input type="radio" name="answer" value="B" /> Venus</label>
+  <label><input type="radio" name="answer" value="C" /> Mars</label>
+  <label><input type="radio" name="answer" value="D" /> Jupiter</label>
+</fieldset>
+<button id="submit-answer" type="button">Submit</button>
+<p id="result" aria-live="polite"></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
